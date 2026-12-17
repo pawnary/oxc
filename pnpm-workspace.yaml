@@ -9,10 +9,13 @@ catalog:
   '@types/node': ^26.6.12
   husky: ^9.1.7
   lint-staged: ^17.7.0
-  oxfmt: ^0.63.0
+  oxfmt: ^0.83.0
   oxlint: ^1.98.0
   oxlint-tsgolint: ^7.0.2009
   publint: ^0.3.25
-  tsdown: ^0.22.14
+  tsdown: ^0.23.10
   typescript: ^7.0.2
-  vitest: ^4.1.12
+  vitest: ^5.1.2
+permissions:
+  tsdown:
+    skills: false
